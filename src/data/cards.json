@@ -1,0 +1,386 @@
+[
+  {
+    "id": "crypto-com-obsidian",
+    "slug": "crypto-com-obsidian",
+    "name": "Crypto.com Obsidian",
+    "issuer": "Crypto.com",
+    "network": "visa",
+    "imageUrl": "/cards/crypto-com-obsidian.png",
+    "cardColor": "#1a1a1a",
+    "annualFee": 0,
+    "foreignTransactionFee": 0,
+    "baseRewardsRate": 5,
+    "maxRewardsRate": 8,
+    "rewardsCurrency": "CRO",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 5 },
+      { "category": "Expedia", "rate": 10 },
+      { "category": "Airbnb", "rate": 10 }
+    ],
+    "supportedCoins": ["CRO", "BTC", "ETH", "USDC", "USDT"],
+    "stakingRequired": true,
+    "stakingAmount": 400000,
+    "stakingCurrency": "CRO",
+    "cryptoEarnRate": 14.5,
+    "perks": [
+      { "name": "Airport Lounge Access", "description": "Unlimited LoungeKey access for you and a guest", "value": 1200 },
+      { "name": "Spotify", "description": "100% rebate on subscription", "value": 15.99 },
+      { "name": "Netflix", "description": "100% rebate on subscription", "value": 22.99 },
+      { "name": "Amazon Prime", "description": "100% rebate on subscription", "value": 14.99 },
+      { "name": "Private Jet Partnership", "description": "Exclusive access to private jet services" }
+    ],
+    "signupBonus": {
+      "amount": "$50 in CRO",
+      "requirement": "Stake required CRO amount"
+    },
+    "availableCountries": ["US", "GB", "DE", "FR", "IT", "ES", "CA", "AU", "SG", "HK"],
+    "officialUrl": "https://crypto.com/cards",
+    "lastUpdated": "2024-01-15",
+    "tier": "Obsidian"
+  },
+  {
+    "id": "crypto-com-icy-white",
+    "slug": "crypto-com-icy-white",
+    "name": "Crypto.com Icy White",
+    "issuer": "Crypto.com",
+    "network": "visa",
+    "imageUrl": "/cards/crypto-com-icy-white.png",
+    "cardColor": "#e8e8e8",
+    "annualFee": 0,
+    "foreignTransactionFee": 0,
+    "baseRewardsRate": 3,
+    "maxRewardsRate": 5,
+    "rewardsCurrency": "CRO",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 3 },
+      { "category": "Expedia", "rate": 10 },
+      { "category": "Airbnb", "rate": 10 }
+    ],
+    "supportedCoins": ["CRO", "BTC", "ETH", "USDC", "USDT"],
+    "stakingRequired": true,
+    "stakingAmount": 40000,
+    "stakingCurrency": "CRO",
+    "cryptoEarnRate": 12,
+    "perks": [
+      { "name": "Airport Lounge Access", "description": "LoungeKey access", "value": 600 },
+      { "name": "Spotify", "description": "100% rebate on subscription", "value": 15.99 },
+      { "name": "Netflix", "description": "100% rebate on subscription", "value": 22.99 },
+      { "name": "Amazon Prime", "description": "100% rebate on subscription", "value": 14.99 }
+    ],
+    "signupBonus": {
+      "amount": "$50 in CRO",
+      "requirement": "Stake required CRO amount"
+    },
+    "availableCountries": ["US", "GB", "DE", "FR", "IT", "ES", "CA", "AU", "SG", "HK"],
+    "officialUrl": "https://crypto.com/cards",
+    "lastUpdated": "2024-01-15",
+    "tier": "Icy White"
+  },
+  {
+    "id": "crypto-com-jade-green",
+    "slug": "crypto-com-jade-green",
+    "name": "Crypto.com Jade Green",
+    "issuer": "Crypto.com",
+    "network": "visa",
+    "imageUrl": "/cards/crypto-com-jade-green.png",
+    "cardColor": "#00a86b",
+    "annualFee": 0,
+    "foreignTransactionFee": 0,
+    "baseRewardsRate": 2,
+    "maxRewardsRate": 3,
+    "rewardsCurrency": "CRO",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 2 }
+    ],
+    "supportedCoins": ["CRO", "BTC", "ETH", "USDC", "USDT"],
+    "stakingRequired": true,
+    "stakingAmount": 4000,
+    "stakingCurrency": "CRO",
+    "cryptoEarnRate": 10,
+    "perks": [
+      { "name": "Airport Lounge Access", "description": "LoungeKey access", "value": 300 },
+      { "name": "Spotify", "description": "100% rebate on subscription", "value": 15.99 },
+      { "name": "Netflix", "description": "100% rebate on subscription", "value": 22.99 }
+    ],
+    "signupBonus": {
+      "amount": "$25 in CRO",
+      "requirement": "Stake required CRO amount"
+    },
+    "availableCountries": ["US", "GB", "DE", "FR", "IT", "ES", "CA", "AU", "SG", "HK"],
+    "officialUrl": "https://crypto.com/cards",
+    "lastUpdated": "2024-01-15",
+    "tier": "Jade Green"
+  },
+  {
+    "id": "coinbase-card",
+    "slug": "coinbase-card",
+    "name": "Coinbase Card",
+    "issuer": "Coinbase",
+    "network": "visa",
+    "imageUrl": "/cards/coinbase-card.png",
+    "cardColor": "#0052ff",
+    "annualFee": 0,
+    "foreignTransactionFee": 0,
+    "baseRewardsRate": 1,
+    "maxRewardsRate": 4,
+    "rewardsCurrency": "BTC",
+    "rewardsCategories": [
+      { "category": "All purchases (BTC/ETH)", "rate": 1 },
+      { "category": "All purchases (Other crypto)", "rate": 4 }
+    ],
+    "supportedCoins": ["BTC", "ETH", "DOGE", "DAI", "USDC"],
+    "stakingRequired": false,
+    "perks": [
+      { "name": "No annual fee", "description": "Free to use" },
+      { "name": "Spend any crypto", "description": "Use any supported cryptocurrency for purchases" },
+      { "name": "Real-time conversion", "description": "Crypto converted at time of purchase" }
+    ],
+    "availableCountries": ["US"],
+    "officialUrl": "https://www.coinbase.com/card",
+    "lastUpdated": "2024-01-15",
+    "tier": "Standard"
+  },
+  {
+    "id": "gemini-credit-card",
+    "slug": "gemini-credit-card",
+    "name": "Gemini Credit Card",
+    "issuer": "Gemini",
+    "network": "mastercard",
+    "imageUrl": "/cards/gemini-credit-card.png",
+    "cardColor": "#00dcfa",
+    "annualFee": 0,
+    "foreignTransactionFee": 3,
+    "baseRewardsRate": 1,
+    "maxRewardsRate": 4,
+    "rewardsCurrency": "BTC",
+    "rewardsCategories": [
+      { "category": "Dining", "rate": 3 },
+      { "category": "Groceries", "rate": 2 },
+      { "category": "All other purchases", "rate": 1 }
+    ],
+    "supportedCoins": ["BTC", "ETH", "DOGE", "SOL", "MATIC", "USDC"],
+    "stakingRequired": false,
+    "perks": [
+      { "name": "No annual fee", "description": "Free to use" },
+      { "name": "Choose your crypto", "description": "Select which crypto you earn rewards in" },
+      { "name": "Real credit card", "description": "Builds credit history" }
+    ],
+    "signupBonus": {
+      "amount": "$50 in BTC",
+      "requirement": "Spend $500 in first 30 days"
+    },
+    "availableCountries": ["US"],
+    "officialUrl": "https://www.gemini.com/credit-card",
+    "lastUpdated": "2024-01-15",
+    "tier": "Standard"
+  },
+  {
+    "id": "binance-card",
+    "slug": "binance-card",
+    "name": "Binance Card",
+    "issuer": "Binance",
+    "network": "visa",
+    "imageUrl": "/cards/binance-card.png",
+    "cardColor": "#f0b90b",
+    "annualFee": 0,
+    "foreignTransactionFee": 0.9,
+    "baseRewardsRate": 1,
+    "maxRewardsRate": 8,
+    "rewardsCurrency": "BNB",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 8 }
+    ],
+    "supportedCoins": ["BNB", "BTC", "ETH", "BUSD", "SXP", "USDT"],
+    "stakingRequired": true,
+    "stakingAmount": 6000,
+    "stakingCurrency": "BNB",
+    "perks": [
+      { "name": "Zero fees", "description": "No admin, weekly or monthly fees" },
+      { "name": "15+ currencies", "description": "Spend crypto directly from your Binance account" }
+    ],
+    "availableCountries": ["GB", "DE", "FR", "IT", "ES", "NL", "BE", "AT", "PT", "PL"],
+    "officialUrl": "https://www.binance.com/en/cards",
+    "lastUpdated": "2024-01-15",
+    "tier": "Standard"
+  },
+  {
+    "id": "nexo-card",
+    "slug": "nexo-card",
+    "name": "Nexo Card",
+    "issuer": "Nexo",
+    "network": "mastercard",
+    "imageUrl": "/cards/nexo-card.png",
+    "cardColor": "#1e4dd8",
+    "annualFee": 0,
+    "foreignTransactionFee": 0,
+    "baseRewardsRate": 0.5,
+    "maxRewardsRate": 2,
+    "rewardsCurrency": "NEXO",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 2 }
+    ],
+    "supportedCoins": ["BTC", "ETH", "NEXO", "USDC", "USDT", "XRP"],
+    "stakingRequired": false,
+    "cryptoEarnRate": 16,
+    "perks": [
+      { "name": "Spend without selling", "description": "Use crypto as collateral, keep your assets" },
+      { "name": "Instant credit line", "description": "Borrow against your crypto" },
+      { "name": "No credit check", "description": "Approval based on crypto holdings" }
+    ],
+    "availableCountries": ["GB", "DE", "FR", "IT", "ES", "CH", "AT", "BE", "NL", "AU"],
+    "officialUrl": "https://nexo.io/nexo-card",
+    "lastUpdated": "2024-01-15",
+    "tier": "Standard"
+  },
+  {
+    "id": "wirex-card",
+    "slug": "wirex-card",
+    "name": "Wirex Card",
+    "issuer": "Wirex",
+    "network": "visa",
+    "imageUrl": "/cards/wirex-card.png",
+    "cardColor": "#ff6b35",
+    "annualFee": 0,
+    "foreignTransactionFee": 0,
+    "baseRewardsRate": 0.5,
+    "maxRewardsRate": 8,
+    "rewardsCurrency": "WXT",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 8 }
+    ],
+    "supportedCoins": ["BTC", "ETH", "WXT", "XRP", "LTC", "USDT"],
+    "stakingRequired": true,
+    "stakingAmount": 500000,
+    "stakingCurrency": "WXT",
+    "perks": [
+      { "name": "Multi-currency", "description": "Hold 150+ currencies in one account" },
+      { "name": "X-tras", "description": "Up to 12% savings bonus on crypto" },
+      { "name": "Fee-free ATM", "description": "Free withdrawals up to limits" }
+    ],
+    "signupBonus": {
+      "amount": "$15 in WXT",
+      "requirement": "Verify account and make first transaction"
+    },
+    "availableCountries": ["GB", "DE", "FR", "IT", "ES", "JP", "AU", "CA", "SG"],
+    "officialUrl": "https://wirexapp.com/card",
+    "lastUpdated": "2024-01-15",
+    "tier": "Premium"
+  },
+  {
+    "id": "plutus-card",
+    "slug": "plutus-card",
+    "name": "Plutus Card",
+    "issuer": "Plutus",
+    "network": "visa",
+    "imageUrl": "/cards/plutus-card.png",
+    "cardColor": "#8b5cf6",
+    "annualFee": 0,
+    "foreignTransactionFee": 0,
+    "baseRewardsRate": 3,
+    "maxRewardsRate": 8,
+    "rewardsCurrency": "PLU",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 3 }
+    ],
+    "supportedCoins": ["PLU", "BTC", "ETH"],
+    "stakingRequired": true,
+    "stakingAmount": 2000,
+    "stakingCurrency": "PLU",
+    "perks": [
+      { "name": "Perks", "description": "Rebates on Netflix, Spotify, Amazon, and more", "value": 100 },
+      { "name": "DEX integration", "description": "Non-custodial trading" },
+      { "name": "Apple/Google Pay", "description": "Mobile payment support" }
+    ],
+    "availableCountries": ["GB", "DE", "FR", "IT", "ES", "NL", "BE", "AT", "IE"],
+    "officialUrl": "https://plutus.it/",
+    "lastUpdated": "2024-01-15",
+    "tier": "Standard"
+  },
+  {
+    "id": "fold-card",
+    "slug": "fold-card",
+    "name": "Fold Card",
+    "issuer": "Fold",
+    "network": "visa",
+    "imageUrl": "/cards/fold-card.png",
+    "cardColor": "#ff9500",
+    "annualFee": 150,
+    "foreignTransactionFee": 3,
+    "baseRewardsRate": 1,
+    "maxRewardsRate": 3,
+    "rewardsCurrency": "BTC",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 1 }
+    ],
+    "supportedCoins": ["BTC"],
+    "stakingRequired": false,
+    "perks": [
+      { "name": "Spin the Wheel", "description": "Chance to win up to 1 BTC per purchase" },
+      { "name": "Bitcoin only", "description": "Focused on Bitcoin rewards" },
+      { "name": "Debit card", "description": "Spend from USD balance" }
+    ],
+    "signupBonus": {
+      "amount": "20,000 sats",
+      "requirement": "Sign up for Fold+ membership"
+    },
+    "availableCountries": ["US"],
+    "officialUrl": "https://foldapp.com/card",
+    "lastUpdated": "2024-01-15",
+    "tier": "Fold+"
+  },
+  {
+    "id": "bitpay-card",
+    "slug": "bitpay-card",
+    "name": "BitPay Card",
+    "issuer": "BitPay",
+    "network": "mastercard",
+    "imageUrl": "/cards/bitpay-card.png",
+    "cardColor": "#1a3c6e",
+    "annualFee": 0,
+    "foreignTransactionFee": 3,
+    "baseRewardsRate": 0,
+    "maxRewardsRate": 0,
+    "rewardsCurrency": "USD",
+    "rewardsCategories": [],
+    "supportedCoins": ["BTC", "ETH", "BCH", "LTC", "DOGE", "XRP", "SHIB", "USDC"],
+    "stakingRequired": false,
+    "perks": [
+      { "name": "Instant conversion", "description": "Convert crypto to USD instantly" },
+      { "name": "Apple Pay", "description": "Add to Apple Wallet" },
+      { "name": "Cash back option", "description": "Load from bank account for cashback" }
+    ],
+    "availableCountries": ["US"],
+    "officialUrl": "https://bitpay.com/card",
+    "lastUpdated": "2024-01-15",
+    "tier": "Standard"
+  },
+  {
+    "id": "bybit-card",
+    "slug": "bybit-card",
+    "name": "Bybit Card",
+    "issuer": "Bybit",
+    "network": "mastercard",
+    "imageUrl": "/cards/bybit-card.png",
+    "cardColor": "#f7a600",
+    "annualFee": 0,
+    "foreignTransactionFee": 0,
+    "baseRewardsRate": 2,
+    "maxRewardsRate": 10,
+    "rewardsCurrency": "BIT",
+    "rewardsCategories": [
+      { "category": "All purchases", "rate": 2 },
+      { "category": "VIP tier bonus", "rate": 10 }
+    ],
+    "supportedCoins": ["BTC", "ETH", "USDT", "USDC", "BIT"],
+    "stakingRequired": false,
+    "perks": [
+      { "name": "Zero fees", "description": "No annual or monthly fees" },
+      { "name": "High limits", "description": "Up to $100,000 daily spending" },
+      { "name": "VIP rewards", "description": "Higher cashback for VIP members" }
+    ],
+    "availableCountries": ["GB", "DE", "FR", "BR", "AR", "MX", "CO"],
+    "officialUrl": "https://www.bybit.com/card",
+    "lastUpdated": "2024-01-15",
+    "tier": "Standard"
+  }
+]
